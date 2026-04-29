@@ -1,0 +1,21 @@
+Updated Normalization test v2:
+"CIPROCON EYE/EAR DROPS5ML(YEMEN)NP" -> "ciprocon eed"
+"CIPROCON EYE/EAR DROPS10ML(INDIANA)" -> "ciprocon eed"
+"CIPROFLOXACIN EYE/EAR DROPS" -> "ciprofloxacin eed"
+"CIPROFLOXACIN EYE DROPS" -> "ciprofloxacin ed"
+"CIPROCON EYE DROPS 10ML" -> "ciprocon ed"
+"CIPROCON EED 10ML (ETHIOPIA)NP" -> "ciprocon eed"
+"CIPROCON EYE DROPS 5ML (DHS)" -> "ciprocon ed"
+
+--- Matching Test ---
+YEMEN normalizes to: "ciprocon eed"
+INDIANA normalizes to: "ciprocon eed"
+Formula normalizes to: "ciprofloxacin eed"
+YEMEN === INDIANA: true
+
+--- Debug YEMEN step by step ---
+1. lowercase: "ciprocon eye/ear drops5ml(yemen)np"
+2. after parentheses removal: "ciprocon eye/ear drops5mlnp"
+3. after dosage removal: "ciprocon eye/ear dropsnp"
+4. after suffix at end: "ciprocon eye/ear drops"
+5. after suffix standalone: "ciprocon eye/ear drops"

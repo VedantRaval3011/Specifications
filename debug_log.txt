@@ -1,0 +1,3 @@
+Testing parser on: C:\Dev\coa\files\5. BIMATOPROST OPHTHALMIC SOLUTION_FP SPEC_SPFBM044G1D-4.docx
+Found 3 tables.
+Done. Wrote to debug_output.json

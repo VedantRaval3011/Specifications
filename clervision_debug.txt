@@ -1,0 +1,12 @@
+=== CLER VISION products ===
+Count: 1
+
+Product Code: CV150B13H
+Product Name: CLER VISION 10ML(CONGO)
+MFC Code: (EMPTY)
+MFC Name: (EMPTY)
+Test Type: 0
+Status: yellow
+
+=== Products with CLEAR/CLER/VISION in MFC Name ===
+Count: 0
